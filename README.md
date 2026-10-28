@@ -59,6 +59,16 @@ The current work includes molecular exploration, visual research simulations and
 
 [Read the PolyMath research story →](POLYMATH.md)
 
+## SaaS Agents: distribution for useful products
+
+[**Explore SaaS Agents / Affiliates →**](https://bot.pharmweb3.com/affiliates)
+
+SaaS Agents is the affiliate programme for AI Predicto, built around partner applications, individual referral codes, install attribution, Google Play purchase verification and transparent reporting. It reflects my work beyond app development: making distribution and partner onboarding part of the product.
+
+The programme advertises a **50% share of eligible net referral revenue**, with monthly payouts after a **$100 threshold**, subject to its approval and programme terms. Earnings depend on verified qualifying purchases; a referral code is not an earnings guarantee. The illustrative dashboard graphics are not evidence of an agent's actual results.
+
+[Apply or read the programme](https://bot.pharmweb3.com/affiliates) · [Explore my product portfolio](https://pharmweb3.com/portfolio)
+
 ## Explore more of my work
 
 ### Learn to build with AI
