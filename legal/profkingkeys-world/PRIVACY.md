@@ -1,6 +1,6 @@
 # Profkingkeys World — Privacy Policy
 
-Effective date: 4 October 2026. Version: 1.0.
+Last updated: 7 December 2026.
 
 Kingsley Umoh (Profkingkeys / PharmWeb3), Nigeria, operates Profkingkeys World.
 For privacy requests, contact the operator through
@@ -13,18 +13,16 @@ tokens, or put personal account details in public GitHub issues.
   A guest identity is not a claim of complete anonymity. Appearance and settings are
   saved on the device; the service uses district membership and temporary in-world
   movement, facing, seating and gesture data to show connected visitors.
-- **Accounts:** full name, email, authentication records and an optional sign-in
-  username are used for signup, login, verification, recovery and protected actions.
-  Supabase Auth handles password authentication. Account appearance may be stored
-  for restoration across sessions; session credentials are held in platform storage.
+- **Accounts:** the game uses email and one-time codes to sign in to an eligible account. Supabase Auth verifies codes and manages guest and signed-in sessions. The account can include a display name. Account appearance may be stored for restoration across sessions, and session credentials are held on the device.
 - **Business content:** business profiles, merchant contact details you choose to
   publish, catalogue entries, uploaded photos, adverts, ownership and term records,
   and moderation decisions support advertising and business discovery.
 - **Activity and support:** visits, catalogue interactions, enquiry/composer activity,
   reports and audit records support metrics, moderation, security and troubleshooting.
   Opening an email composer is an activity event, not proof that an email was sent.
-  Login abuse controls use a server-derived hash of network identity; infrastructure
-  providers may also process IP addresses and request logs.
+  Infrastructure providers may process IP addresses and request logs.
+- **Referral installs:** if you install through an eligible PharmWeb3 referral link, the Android game can send a referral code, the Android package name and a pseudonymous app-scoped device identifier to PharmWeb3 to attribute and deduplicate the install. The raw Android identifier is not included in the referral request.
+- **Publishing subscriptions:** where subscriptions are enabled, Google Play handles payment. The game and its backend use Google Play purchase and subscription identifiers, status and expiry to verify and maintain publishing access. The game does not ask for card or bank details.
 
 The app does not need your real-world precise location to show your avatar in the
 virtual world. The Android photo picker provides photos you select; it does not
@@ -44,7 +42,7 @@ Optional publication consent can be withdrawn through available owner controls o
 by contacting the operator.
 
 Supabase provides authentication, database, storage, functions and Realtime services.
-GitHub hosts these policy pages and development resources. Their services may process
+Google Play provides Android update checks and billing when enabled. GitHub hosts these policy pages and development resources. Their services may process
 data outside Nigeria under their applicable arrangements. The operator must apply
 the safeguards required by applicable law to transfers. These pages do not claim
 that all data is stored in Nigeria. Merchant enquiries opened in your email app are
@@ -73,9 +71,7 @@ will handle incidents and any required notifications under applicable law.
 
 You may explore as a guest, change device settings/appearance, sign out, choose what
 business contact details to publish, and use available reporting and content controls.
-Contact the operator privately to request access, correction, export, deletion,
-restriction or to object or withdraw applicable consent. Identity verification may
-be needed; legal retention requirements may limit deletion of particular records.
+Use [Request account deletion](./ACCOUNT-DELETION.md) or the matching link in Settings to initiate an account deletion request. Contact the operator privately to request access, correction, export or restriction, to object or to withdraw applicable consent. Identity verification may be needed. Legal retention requirements may limit deletion of particular records.
 Logging out is not account deletion. You may raise a complaint with the Nigeria Data
 Protection Commission or another competent regulator under applicable law.
 
