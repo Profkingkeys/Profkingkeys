@@ -16,6 +16,11 @@
 
 [Visit PharmWeb3](https://pharmweb3.com/) · [My portfolio](https://pharmweb3.com/portfolio) · [Book a call](https://calendar.app.google/77KYPumtrbZx4zAA7) · [Investment, testing & collaboration](https://docs.google.com/forms/d/e/1FAIpQLSeYyXLzXJF0XhbcM1luC8kFGfJVhhOwaKrW1szyjTxUssd-ow/viewform?usp=publish-editor) · [Founder story, roadmap & evidence](PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/prof-king-keys-110a24229) · [X / Twitter](https://x.com/Profkingkeys)
 
+## Product white papers
+
+- **[Download the Kryptode white paper (PDF)](white-papers/kryptode-white-paper.pdf?raw=1)**: Nearby messaging, file sharing and local coordination when internet access is unreliable.
+- **[Download the Rank Raid white paper (PDF)](white-papers/rank-raid-white-paper.pdf?raw=1)**: How to discover and list websites, how raids work, and what to measure beyond leaderboard position.
+
 ## The PharmWeb3 ecosystem: one mission, different barriers
 
 | Product | The problem it addresses | How it supports the PharmWeb3 mission | Current position |

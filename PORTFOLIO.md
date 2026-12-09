@@ -12,6 +12,11 @@ A **licensed lead pharmacist** is part of the core team. The founder reports tha
 
 [Return to my GitHub profile](README.md) · [Book a founder conversation](https://calendar.app.google/77KYPumtrbZx4zAA7) · [Investment, testing & collaboration](https://docs.google.com/forms/d/e/1FAIpQLSeYyXLzXJF0XhbcM1luC8kFGfJVhhOwaKrW1szyjTxUssd-ow/viewform?usp=publish-editor) · [Explore PharmWeb3](https://pharmweb3.com/) · [Public PharmWeb3 engineering labs](https://github.com/Profkingkeys/PharmWeb3)
 
+## Product white papers
+
+- **[Download the Kryptode white paper (PDF)](white-papers/kryptode-white-paper.pdf?raw=1)**: Nearby messaging, file sharing and local coordination when internet access is unreliable.
+- **[Download the Rank Raid white paper (PDF)](white-papers/rank-raid-white-paper.pdf?raw=1)**: How to discover and list websites, how raids work, and what to measure beyond leaderboard position.
+
 ## The story: one mission, several barriers
 
 A person may need a pharmacist's advice but be unable to afford a consultation, travel easily or distinguish professional support from misinformation. Even when good services exist, people may not know where to find them or have dependable connectivity.
