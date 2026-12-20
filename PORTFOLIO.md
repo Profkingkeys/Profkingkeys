@@ -110,7 +110,7 @@ My goal is to contribute to the discovery of safer cancer treatments. A useful r
 | [KidSim](https://github.com/Profkingkeys/Kid-Simulation) | Five home missions, timed washing, tests and offline release | Playable educational prototype; learning efficacy not measured |
 | [AI Library](https://github.com/Profkingkeys/Ai-ebooks) | 32 guides, source links, data-analysis lab, reader and individual downloads | Practical guides; specialist review remains open |
 | [Simulation Games](https://github.com/Profkingkeys/Simulation-Games) | Catalog, scenario standards and contribution routes | Collection and programme hub |
-| [Early AI adoption & prompt engineering](EARLY_AI_ADOPTION_EVIDENCE.md) | Dated OpenAI emails (from December 2022), Microsoft Bing AI waitlist (February 2023) and preview invitation (May 2023) | Original emails remain private; redacted evidence can be shared; first ChatGPT use date remains unverified |
+| [Early AI adoption & prompt engineering](EARLY_AI_ADOPTION_EVIDENCE.md) | Estimated ChatGPT account origin (December 2022), dated OpenAI emails, Microsoft Bing AI waitlist (February 2023) and preview invitation (May 2023) | Account age is approximate; original emails remain private and redacted evidence can be shared; first conversation date remains unverified |
 
 **Private by design:** The source repositories for Kryptode, Profkingkeys World and Rank Raid are not exposed in this public portfolio. Public storytelling does not require publishing proprietary implementation or granting blanket access. Any technical due diligence can be scoped separately by the owner.
 
@@ -120,11 +120,12 @@ My goal is to contribute to the discovery of safer cancer treatments. A useful r
 
 ## Prompt engineering, OpenAI and early Bing AI
 
-**Early ChatGPT user and prompt engineer.** My AI workflow centers on specific instructions, iterative prompt refinement, response evaluation, and practical implementation in software and learning products. My historical email records place my involvement with the broader OpenAI ecosystem in **December 2022** and with Microsoft's **new Bing AI preview** in **early 2023**.
+**Early ChatGPT adopter (December 2022, estimated) and prompt engineer.** My AI workflow centers on specific instructions, iterative prompt refinement, response evaluation, and practical implementation in software and learning products. My historical email records place my involvement with the broader OpenAI ecosystem in **December 2022** and with Microsoft's **new Bing AI preview** in **early 2023**.
 
 | Date (UTC) | Historical milestone | Verification |
 |---|---|---|
 | **15 Dec 2022** | Received OpenAI's *New and Improved Embeddings API* announcement | Sender + subject + date, with a copyable Gmail search |
+| **Mid-Dec 2022 (estimated)** | ChatGPT account origin, approximately within its first month of public availability | Account age of approximately 209 weeks as of 20 Dec 2026; exact signup date is not independently verified |
 | **15 Feb 2023** | Microsoft confirmed my place on the **new Bing AI** waitlist | *You're on the waitlist for the new Bing!* |
 | **7 Mar 2023** | Received OpenAI's ChatGPT and Whisper developer API announcement | *API Updates: ChatGPT, Whisper, and Developer Policies* |
 | **14 Mar 2023** | Received OpenAI's GPT-4 launch invitation | *GPT-4 is here – join the live demo for developers at 1 pm PDT!* |
@@ -135,7 +136,7 @@ My goal is to contribute to the discovery of safer cancer treatments. A useful r
 
 **Historical ChatGPT conversations:** [Conversation 1](https://chatgpt.com/s/t_69b8030cbf388191b66834b41e49bb2b) · [Conversation 2](https://chatgpt.com/s/t_69b803df1b688191a46d9c204e5e0663) · [Conversation 3](https://chatgpt.com/s/t_69b80496c5f48191bf43b9f96bfb7fb9). Their original creation dates have not been verified.
 
-**Evidence limits:** OpenAI announcements do not by themselves establish a ChatGPT creation date, API usage or privileged access. A Bing AI waitlist email confirms joining the list; the later access invitation confirms an invitation was issued. Original inbox items remain private unless the owner shares redacted copies.
+**Evidence limits:** The ChatGPT account-origin estimate comes from a rounded account age, not a registration timestamp or a first-chat record. OpenAI announcements do not by themselves establish a ChatGPT creation date, API usage or privileged access. A Bing AI waitlist email confirms joining the list; the later access invitation confirms an invitation was issued. Original inbox items remain private unless the owner shares redacted copies.
 
 ## What the evidence does not establish
 
