@@ -4,9 +4,15 @@
 
 ## Portfolio-ready summary
 
-Early AI adopter with documented contact from **OpenAI dating to December 2022**, including 2023 ChatGPT/Whisper developer announcements and the GPT-4 launch. Joined Microsoft's **new Bing AI preview waitlist in February 2023** and received an **early-preview access invitation in May 2023**. Today, this interest informs my prompt-engineering practice: writing structured instructions, iterating on outputs, evaluating responses, and building AI-assisted workflows.
+Early ChatGPT adopter with an **estimated December 2022 account origin**, alongside documented contact from **OpenAI dating to December 2022**, including 2023 ChatGPT/Whisper developer announcements and the GPT-4 launch. Joined Microsoft's **new Bing AI preview waitlist in February 2023** and received an **early-preview access invitation in May 2023**. Today, this interest informs my prompt-engineering practice: writing structured instructions, iterating on outputs, evaluating responses, and building AI-assisted workflows.
 
 **Evidence boundary:** The December 2022 OpenAI announcement establishes a dated OpenAI email connection, **not** an exact ChatGPT account-creation date, a ChatGPT conversation, or an API deployment. A Bing waitlist confirmation documents registration, while its later welcome email documents an invitation to access the early preview—not necessarily actual product usage. The earliest date of the owner's ChatGPT conversations is still unverified.
+
+## ChatGPT account-age estimate — December 2026
+
+On 20 December 2026, ChatGPT reported an approximate account age of **209 weeks** during a conversation with the owner. Counting backwards gives an estimated origin of **18 December 2022**, within approximately the first month of ChatGPT's public availability.
+
+This is an account-age estimate, not an independently verified registration timestamp or proof of the date of the first conversation. The appropriate public portfolio wording is **"Early ChatGPT adopter since December 2022 (estimated)."** The historical email records below remain separate supporting evidence of early OpenAI engagement.
 
 ## Dated evidence — original messages
 
