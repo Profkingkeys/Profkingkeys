@@ -1,0 +1,74 @@
+{
+  "subject": "Kingsley Umoh",
+  "source_note": "Public metadata-only evidence. ChatGPT timestamps were extracted from the personal data export; email records are transcribed from previously reviewed original mailbox metadata. This is not a raw mailbox export.",
+  "chatgpt_first_recorded_message": {
+    "export_member": "conversations-016.json",
+    "conversation_index_zero_based": 32,
+    "conversation_metadata": {
+      "create_time": 1670618818.108552
+    },
+    "first_user_message_metadata": {
+      "author": {
+        "role": "user"
+      },
+      "create_time": 1670618818.108996
+    },
+    "decoded_utc": "2022-12-09T20:46:58.108996+00:00",
+    "decoded_wat": "2022-12-09T21:46:58.108996+01:00",
+    "conversations_inspected": 2178,
+    "user_message_timestamps_inspected": 17296,
+    "scope": "Earliest recorded message, not account registration."
+  },
+  "openai_email_evidence": [
+    {
+      "platform": "OpenAI",
+      "sent_at_utc": "2022-12-15T23:01Z",
+      "timestamp_precision": "minute",
+      "subject": "New and Improved Embeddings API",
+      "sender": "noreply@email.openai.com",
+      "evidence": "An OpenAI developer/product announcement reached the account in 2022"
+    },
+    {
+      "platform": "OpenAI",
+      "sent_at_utc": "2023-03-07T17:17Z",
+      "timestamp_precision": "minute",
+      "subject": "API Updates: ChatGPT, Whisper, and Developer Policies",
+      "sender": "noreply@email.openai.com",
+      "evidence": "OpenAI sent a ChatGPT/Whisper developer update"
+    },
+    {
+      "platform": "OpenAI",
+      "sent_at_utc": "2023-03-14T17:47Z",
+      "timestamp_precision": "minute",
+      "subject": "GPT-4 is here – join the live demo for developers at 1 pm PDT!",
+      "sender": "noreply@email.openai.com",
+      "evidence": "OpenAI sent a GPT-4 announcement"
+    },
+    {
+      "platform": "OpenAI",
+      "sent_at_utc": "2023-07-11T14:17Z",
+      "timestamp_precision": "minute",
+      "subject": "OpenAI - Verify your email",
+      "sender": "noreply@tm.openai.com",
+      "evidence": "An OpenAI account email verification request was issued; this alone does not establish completed verification"
+    }
+  ],
+  "microsoft_bing_ai_email_evidence": [
+    {
+      "platform": "Microsoft new Bing AI",
+      "sent_at_utc": "2023-02-15T16:02Z",
+      "timestamp_precision": "minute",
+      "subject": "You're on the waitlist for the new Bing!",
+      "sender": "notifications@email3.bing.com",
+      "evidence": "Registration on Microsoft's early AI search waitlist was acknowledged"
+    },
+    {
+      "platform": "Microsoft new Bing AI",
+      "sent_at_utc": "2023-05-26T12:12Z",
+      "timestamp_precision": "minute",
+      "subject": "You're in! Welcome to the new Bing!",
+      "sender": "notifications@email3.bing.com",
+      "evidence": "Microsoft's early Bing AI preview access invitation was received"
+    }
+  ]
+}
