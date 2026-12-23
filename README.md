@@ -108,11 +108,11 @@ Runnable labs for AI tool routing, SaaS boundaries, MySQL, paper-trading researc
 
 ## Prompt engineering and early AI adoption
 
-I am an **early ChatGPT adopter (December 2022, estimated) and prompt engineer**. My ChatGPT account dates back to approximately the first month of its public availability, based on the account-age information available in December 2026. My records include an **OpenAI developer announcement received in December 2022**, OpenAI's **ChatGPT/Whisper API update in March 2023**, and participation in **Microsoft's new Bing AI preview waitlist in February 2023**, followed by a **preview access invitation in May 2023**.
+I am an **early ChatGPT adopter since 9 December 2022 and prompt engineer**. My first recorded ChatGPT message is verified by my personal OpenAI data export: **Friday, 9 December 2022, 9:46:58 p.m. WAT (20:46:58 UTC)**, nine days after ChatGPT's public launch. My records include an **OpenAI developer announcement received in December 2022**, OpenAI's **ChatGPT/Whisper API update in March 2023**, and participation in **Microsoft's new Bing AI preview waitlist in February 2023**, followed by a **preview access invitation in May 2023**.
 
 I apply that experience by crafting structured instructions, refining prompts through iteration, evaluating outputs, and turning ideas into practical AI-assisted software workflows.
 
-**Evidence you can reproduce:** [Dated OpenAI and Bing AI timeline, exact email subjects, and copy-paste Gmail searches](EARLY_AI_ADOPTION_EVIDENCE.md). The account-age estimate supports December 2022 as an approximate signup month; the exact registration date and earliest conversation date remain unverified.
+**Evidence:** [Verified ChatGPT export timestamp and dated OpenAI/Bing AI timeline](EARLY_AI_ADOPTION_EVIDENCE.md). The earliest recorded conversation is verified; the separate account-registration timestamp is not. Private conversation contents and account credentials are not published.
 
 **Historical ChatGPT conversations:** [Conversation 1](https://chatgpt.com/s/t_69b8030cbf388191b66834b41e49bb2b) · [Conversation 2](https://chatgpt.com/s/t_69b803df1b688191a46d9c204e5e0663) · [Conversation 3](https://chatgpt.com/s/t_69b80496c5f48191bf43b9f96bfb7fb9)
 
