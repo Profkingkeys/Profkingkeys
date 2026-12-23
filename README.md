@@ -2,7 +2,7 @@
 
 # Kingsley Umoh
 
-**Founder of PharmWeb3 · AI product engineer · Full-stack developer · Pharmacy student**
+**ChatGPT pioneer (since 9 December 2022) · Founder of PharmWeb3 · AI product engineer · Full-stack developer · Pharmacy student**
 
 > **Making healthcare free and accessible to all.** I founded PharmWeb3 to bridge the gap between people and licensed pharmacists—using technology to make professional guidance easier to reach, without cost being the first obstacle.
 
@@ -108,7 +108,7 @@ Runnable labs for AI tool routing, SaaS boundaries, MySQL, paper-trading researc
 
 ## Prompt engineering and early AI adoption
 
-I am an **early ChatGPT adopter since 9 December 2022 and prompt engineer**. My first recorded ChatGPT message is verified by my personal OpenAI data export: **Friday, 9 December 2022, 9:46:58 p.m. WAT (20:46:58 UTC)**, nine days after ChatGPT's public launch. My records include an **OpenAI developer announcement received in December 2022**, OpenAI's **ChatGPT/Whisper API update in March 2023**, and participation in **Microsoft's new Bing AI preview waitlist in February 2023**, followed by a **preview access invitation in May 2023**.
+I am a **ChatGPT pioneer and prompt engineer**, with verified early adoption since 9 December 2022. My first recorded ChatGPT message is verified by my personal OpenAI data export: **Friday, 9 December 2022, 9:46:58 p.m. WAT (20:46:58 UTC)**, nine days after ChatGPT's public launch. My records include an **OpenAI developer announcement received in December 2022**, OpenAI's **ChatGPT/Whisper API update in March 2023**, and participation in **Microsoft's new Bing AI preview waitlist in February 2023**, followed by a **preview access invitation in May 2023**.
 
 I apply that experience by crafting structured instructions, refining prompts through iteration, evaluating outputs, and turning ideas into practical AI-assisted software workflows.
 
