@@ -4,15 +4,20 @@
 
 ## Portfolio-ready summary
 
-Early ChatGPT adopter with an **estimated December 2022 account origin**, alongside documented contact from **OpenAI dating to December 2022**, including 2023 ChatGPT/Whisper developer announcements and the GPT-4 launch. Joined Microsoft's **new Bing AI preview waitlist in February 2023** and received an **early-preview access invitation in May 2023**. Today, this interest informs my prompt-engineering practice: writing structured instructions, iterating on outputs, evaluating responses, and building AI-assisted workflows.
+Early ChatGPT adopter since **9 December 2022 (verified first recorded message)**, alongside documented contact from **OpenAI dating to December 2022**, including 2023 ChatGPT/Whisper developer announcements and the GPT-4 launch. Joined Microsoft's **new Bing AI preview waitlist in February 2023** and received an **early-preview access invitation in May 2023**. Today, this interest informs my prompt-engineering practice: writing structured instructions, iterating on outputs, evaluating responses, and building AI-assisted workflows.
 
-**Evidence boundary:** The December 2022 OpenAI announcement establishes a dated OpenAI email connection, **not** an exact ChatGPT account-creation date, a ChatGPT conversation, or an API deployment. A Bing waitlist confirmation documents registration, while its later welcome email documents an invitation to access the early preview—not necessarily actual product usage. The earliest date of the owner's ChatGPT conversations is still unverified.
+**Evidence boundary:** The December 2022 OpenAI announcement establishes a dated OpenAI email connection, **not** an exact ChatGPT account-creation date, a ChatGPT conversation, or an API deployment. A Bing waitlist confirmation documents registration, while its later welcome email documents an invitation to access the early preview—not necessarily actual product usage. The earliest recorded ChatGPT conversation and user-message timestamp are now verified from the owner's personal data export.
 
-## ChatGPT account-age estimate — December 2026
+## Verified first ChatGPT message — 9 December 2022
 
-On 20 December 2026, ChatGPT reported an approximate account age of **209 weeks** during a conversation with the owner. Counting backwards gives an estimated origin of **18 December 2022**, within approximately the first month of ChatGPT's public availability.
+The owner downloaded a ChatGPT data export on 23 December 2026. Timestamp metadata was checked across **2,178 conversations and 17,296 user messages**, including all available conversation shards.
 
-This is an account-age estimate, not an independently verified registration timestamp or proof of the date of the first conversation. The appropriate public portfolio wording is **"Early ChatGPT adopter since December 2022 (estimated)."** The historical email records below remain separate supporting evidence of early OpenAI engagement.
+| Record | Original Unix timestamp (seconds) | UTC | Nigeria (WAT, UTC+1) |
+|---|---:|---|---|
+| Earliest recorded conversation creation | `1670618818.108552` | 9 Dec 2022, 20:46:58.108552 | 9 Dec 2022, 21:46:58.108552 |
+| Earliest recorded user message | `1670618818.108996` | 9 Dec 2022, 20:46:58.108996 | 9 Dec 2022, 21:46:58.108996 |
+
+This establishes recorded use nine days after ChatGPT's public launch on 30 November 2022. It supersedes the previous rounded account-age estimate. The exact registration date, and any earlier conversation absent from the export, are not established. To reproduce, privately inspect the user's actual exported conversation metadata and find the minimum numeric `create_time` of messages whose author role is `user`. The raw export, IDs and private messages are not published.
 
 ## Dated evidence — original messages
 
