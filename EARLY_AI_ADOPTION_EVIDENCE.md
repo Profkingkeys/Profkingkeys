@@ -12,27 +12,97 @@ Early ChatGPT adopter since **9 December 2022 (verified first recorded message)*
 
 The owner downloaded a ChatGPT data export on 23 December 2026. Timestamp metadata was checked across **2,178 conversations and 17,296 user messages**, including all available conversation shards.
 
-| Record | Original Unix timestamp (seconds) | UTC | Nigeria (WAT, UTC+1) |
-|---|---:|---|---|
-| Earliest recorded conversation creation | `1670618818.108552` | 9 Dec 2022, 20:46:58.108552 | 9 Dec 2022, 21:46:58.108552 |
-| Earliest recorded user message | `1670618818.108996` | 9 Dec 2022, 20:46:58.108996 | 9 Dec 2022, 21:46:58.108996 |
+[Open the public JSON evidence file →](EARLY_AI_ADOPTION_EVIDENCE.json)
+
+```json
+{
+  "export_member": "conversations-016.json",
+  "conversation_index_zero_based": 32,
+  "conversation_metadata": {
+    "create_time": 1670618818.108552
+  },
+  "first_user_message_metadata": {
+    "author": {
+      "role": "user"
+    },
+    "create_time": 1670618818.108996
+  },
+  "decoded_utc": "2022-12-09T20:46:58.108996+00:00",
+  "decoded_wat": "2022-12-09T21:46:58.108996+01:00",
+  "conversations_inspected": 2178,
+  "user_message_timestamps_inspected": 17296,
+  "scope": "Earliest recorded message, not account registration."
+}
+```
 
 This establishes recorded use nine days after ChatGPT's public launch on 30 November 2022. It supersedes the previous rounded account-age estimate. The exact registration date, and any earlier conversation absent from the export, are not established. To reproduce, privately inspect the user's actual exported conversation metadata and find the minimum numeric `create_time` of messages whose author role is `user`. The raw export, IDs and private messages are not published.
 
-## Dated evidence — original messages
+## OpenAI email evidence (JSON)
 
-All timestamps below are **UTC**. Nigeria is UTC+1, so **15 December 2022, 23:01 UTC** corresponds to **16 December 2022, 00:01 in Nigeria**.
+These are metadata-only transcriptions of the previously reviewed original emails. Dates are UTC to the recorded minute; the original private emails are not published.
 
-| Date (UTC) | Platform | Exact email subject | Sender | What this demonstrates |
-|---|---|---|---|---|
-| **15 Dec 2022, 23:01** | OpenAI | **New and Improved Embeddings API** | `noreply@email.openai.com` | An OpenAI developer/product announcement reached the account in 2022 |
-| **15 Feb 2023, 16:02** | Microsoft new Bing AI | **You're on the waitlist for the new Bing!** | `notifications@email3.bing.com` | Registration on Microsoft's early AI search waitlist was acknowledged |
-| **7 Mar 2023, 17:17** | OpenAI | **API Updates: ChatGPT, Whisper, and Developer Policies** | `noreply@email.openai.com` | OpenAI sent a ChatGPT/Whisper developer update |
-| **14 Mar 2023, 17:47** | OpenAI | **GPT-4 is here – join the live demo for developers at 1 pm PDT!** | `noreply@email.openai.com` | OpenAI sent a GPT-4 announcement |
-| **26 May 2023, 12:12** | Microsoft new Bing AI | **You're in! Welcome to the new Bing!** | `notifications@email3.bing.com` | Microsoft's early Bing AI preview access invitation was received |
-| **11 Jul 2023, 14:17** | OpenAI | **OpenAI - Verify your email** | `noreply@tm.openai.com` | An OpenAI account email verification request was issued; this alone does not establish completed verification |
+```json
+[
+  {
+    "platform": "OpenAI",
+    "sent_at_utc": "2022-12-15T23:01Z",
+    "timestamp_precision": "minute",
+    "subject": "New and Improved Embeddings API",
+    "sender": "noreply@email.openai.com",
+    "evidence": "An OpenAI developer/product announcement reached the account in 2022"
+  },
+  {
+    "platform": "OpenAI",
+    "sent_at_utc": "2023-03-07T17:17Z",
+    "timestamp_precision": "minute",
+    "subject": "API Updates: ChatGPT, Whisper, and Developer Policies",
+    "sender": "noreply@email.openai.com",
+    "evidence": "OpenAI sent a ChatGPT/Whisper developer update"
+  },
+  {
+    "platform": "OpenAI",
+    "sent_at_utc": "2023-03-14T17:47Z",
+    "timestamp_precision": "minute",
+    "subject": "GPT-4 is here – join the live demo for developers at 1 pm PDT!",
+    "sender": "noreply@email.openai.com",
+    "evidence": "OpenAI sent a GPT-4 announcement"
+  },
+  {
+    "platform": "OpenAI",
+    "sent_at_utc": "2023-07-11T14:17Z",
+    "timestamp_precision": "minute",
+    "subject": "OpenAI - Verify your email",
+    "sender": "noreply@tm.openai.com",
+    "evidence": "An OpenAI account email verification request was issued; this alone does not establish completed verification"
+  }
+]
+```
 
-## Copy-paste Gmail searches
+## Microsoft new Bing AI email evidence (JSON)
+
+```json
+[
+  {
+    "platform": "Microsoft new Bing AI",
+    "sent_at_utc": "2023-02-15T16:02Z",
+    "timestamp_precision": "minute",
+    "subject": "You're on the waitlist for the new Bing!",
+    "sender": "notifications@email3.bing.com",
+    "evidence": "Registration on Microsoft's early AI search waitlist was acknowledged"
+  },
+  {
+    "platform": "Microsoft new Bing AI",
+    "sent_at_utc": "2023-05-26T12:12Z",
+    "timestamp_precision": "minute",
+    "subject": "You're in! Welcome to the new Bing!",
+    "sender": "notifications@email3.bing.com",
+    "evidence": "Microsoft's early Bing AI preview access invitation was received"
+  }
+]
+```
+
+<details>
+<summary>How to reproduce the email evidence (Gmail search queries)</summary>
 
 Sign in to the owner's Gmail account used for these records, open **[Gmail](https://mail.google.com/)**, then copy any entire line below into the Gmail search bar. Search terms are scoped by sender, subject, and date to help avoid unrelated newsletters.
 
@@ -90,6 +160,8 @@ from:notifications@email3.bing.com after:2023/02/01 before:2023/06/01
 4. State what each document proves. An informational email is not proof of an API subscription or use; a waitlist receipt is not proof of access; the May 2023 Bing welcome message **does** confirm that an access invitation was sent.
 
 These search queries are **reproducibility instructions**, not public links to private email messages. A recruiter cannot retrieve the message without permission from the mailbox owner.
+
+</details>
 
 ## Historical ChatGPT conversation links
 
