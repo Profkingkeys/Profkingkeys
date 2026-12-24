@@ -29,6 +29,16 @@ I offer four services for founders, creators and businesses. Choose the service 
 
 **[View my Fiverr profile and engage my services →](https://www.fiverr.com/kingsleyumoh)**
 
+## Software for sale
+
+**[Prism Gateway — Immersive 3D AI Control Plane](https://pharmweb3-prism-demo.profkingsleyumoh03.chatgpt.site)**
+
+A pre-revenue interactive AI control-plane prototype that presents model routing and usage through an immersive 3D interface. The public buyer preview uses demonstration data and does not perform live provider calls.
+
+[Explore the interactive demo](https://pharmweb3-prism-demo.profkingsleyumoh03.chatgpt.site) · [Watch the design tour](https://pharmweb3-prism-demo.profkingsleyumoh03.chatgpt.site/demo)
+
+**Marketplace:** Submitted to SideProjectors at **$2,500 negotiable**; public listing approval pending. A direct marketplace link will be added after approval.
+
 ## Product white papers
 
 - **[Download the Kryptode white paper (PDF)](white-papers/kryptode-white-paper.pdf?raw=1)**: Nearby messaging, file sharing and local coordination when internet access is unreliable.
