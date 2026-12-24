@@ -37,7 +37,7 @@ A pre-revenue interactive AI control-plane prototype that presents model routing
 
 [Explore the interactive demo](https://pharmweb3-prism-demo.profkingsleyumoh03.chatgpt.site) · [Watch the design tour](https://pharmweb3-prism-demo.profkingsleyumoh03.chatgpt.site/demo)
 
-**Marketplace:** Submitted to SideProjectors at **$2,500 negotiable**; public listing approval pending. A direct marketplace link will be added after approval.
+**Marketplace:** [View the approved SideProjectors listing](https://www.sideprojectors.com/project/127033/prism-gateway-immersive-3d-ai-control-plane) · **$2,500 negotiable**.
 
 ## Product white papers
 
