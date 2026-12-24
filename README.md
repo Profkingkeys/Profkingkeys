@@ -104,7 +104,7 @@ Original illustrated guides to business, entrepreneurship and personal developme
 - [**Build What Sells**](https://readsona.com/book/build-what-sells-kingsley-umoh) — Demand research, validation and product strategy.
 - [**The Billionaire Blueprint**](https://readsona.com/book/the-billionaire-blueprint-kingsley-umoh) — Building scalable products and sustainable businesses.
 
-[**View my author profile on Sọna →**](https://readsona.com/author/kingsley-umoh)
+[**View my author profile on Sọna →**](https://readsona.com/author/kingsley)
 
 ## Explore more of my work
 
