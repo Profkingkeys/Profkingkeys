@@ -105,7 +105,7 @@ Original illustrated guides to business, entrepreneurship and personal developme
 - [**The Billionaire Blueprint**](https://readsona.com/book/the-billionaire-blueprint-kingsley-umoh) — Building scalable products and sustainable businesses.
 - [**The Millionaire's Mindset**](https://readsona.com/book/the-millionaires-mindset-kingsley-umoh) — Practical habits, personal development and lasting value.
 
-[**Browse my published books on Sọna →**](https://readsona.com/author/kingsley-umoh) · [Author profile](https://readsona.com/author/kingsley)
+All my books are on Sọna. Follow me there to hear when the next one is out. [**Browse and follow my author profile →**](https://readsona.com/author/kingsley-umoh?ref=a-SUn2SLo8)
 
 ## Explore more of my work
 
