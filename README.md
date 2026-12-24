@@ -16,6 +16,19 @@
 
 [Visit PharmWeb3](https://pharmweb3.com/) · [My portfolio](https://pharmweb3.com/portfolio) · [Book a call](https://calendar.app.google/77KYPumtrbZx4zAA7) · [Investment, testing & collaboration](https://docs.google.com/forms/d/e/1FAIpQLSeYyXLzXJF0XhbcM1luC8kFGfJVhhOwaKrW1szyjTxUssd-ow/viewform?usp=publish-editor) · [Founder story, roadmap & evidence](PORTFOLIO.md) · [LinkedIn](https://www.linkedin.com/in/prof-king-keys-110a24229) · [X / Twitter](https://x.com/Profkingkeys)
 
+## Hire me on Fiverr
+
+I offer four services for founders, creators and businesses. Choose the service that fits your project, then contact me directly through Fiverr.
+
+| Service | What I deliver |
+|---|---|
+| **[Professional Android apps](https://www.fiverr.com/s/1EbD9rk)** | Package your compatible existing online or offline project into a test APK and release-ready Android bundle. |
+| **[Immersive 3D websites and virtual experiences](https://www.fiverr.com/s/GPBYAL0)** | Interactive 3D webpages and engaging virtual experiences designed around your brand. |
+| **[Custom native Android development](https://www.fiverr.com/s/VroEAVx)** | Premium Android applications built for your specific requirements and agreed device features. |
+| **[Turn your idea into a digital product](https://www.fiverr.com/s/gvNGGj9)** | Original ebooks, polished PDFs and working prototypes developed from your idea. |
+
+**[View my Fiverr profile and engage my services →](https://www.fiverr.com/kingsleyumoh)**
+
 ## Product white papers
 
 - **[Download the Kryptode white paper (PDF)](white-papers/kryptode-white-paper.pdf?raw=1)**: Nearby messaging, file sharing and local coordination when internet access is unreliable.
