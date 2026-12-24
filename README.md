@@ -97,6 +97,15 @@ The programme advertises a **50% share of eligible net referral revenue**, with 
 
 [Apply or read the programme](https://bot.pharmweb3.com/affiliates) · [Explore my product portfolio](https://pharmweb3.com/portfolio)
 
+## Published books — The Value Series
+
+Original illustrated guides to business, entrepreneurship and personal development, published as ebooks on Sọna.
+
+- [**Build What Sells**](https://readsona.com/book/build-what-sells-kingsley-umoh) — Demand research, validation and product strategy.
+- [**The Billionaire Blueprint**](https://readsona.com/book/the-billionaire-blueprint-kingsley-umoh) — Building scalable products and sustainable businesses.
+
+[**View my author profile on Sọna →**](https://readsona.com/author/kingsley-umoh)
+
 ## Explore more of my work
 
 ### Learn to build with AI
