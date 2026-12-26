@@ -39,6 +39,12 @@ A pre-revenue interactive AI control-plane prototype that presents model routing
 
 **Marketplace:** [View the approved SideProjectors listing](https://www.sideprojectors.com/project/127033/prism-gateway-immersive-3d-ai-control-plane) · **$2,500 negotiable**.
 
+**[App Factory — Android APK & AAB Build Engine](https://www.sideprojectors.com/project/127505/app-factory-android-apk-aab-build-engine)**
+
+A self-hosted packaging tool for compatible HTML, ZIP and website projects, with APK/AAB outputs, editable Android wrappers and a private installation guide. Offered as a **non-exclusive commercial software license**; I retain ownership of the engine.
+
+**Marketplace:** [View the approved SideProjectors listing](https://www.sideprojectors.com/project/127505/app-factory-android-apk-aab-build-engine) · **$499**.
+
 ## Product white papers
 
 - **[Download the Kryptode white paper (PDF)](white-papers/kryptode-white-paper.pdf?raw=1)**: Nearby messaging, file sharing and local coordination when internet access is unreliable.
